@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="pbem00" fetch="https://github.com/PBEM00-ACK-7-3-project" />
+
+  <project path="device/oppo/PBEM00" name="android_device_oppo_PBEM00" remote="pbem00" revision="refs/heads/lineage-24.0" />
+  <project path="vendor/oppo/PBEM00" name="proprietary_vendor_oppo_PBEM00" remote="pbem00" revision="refs/heads/lineage-24.0" />
+  <project path="device/oppo/PBEM00-kernel" name="sdm670-kernel-prebuilts" remote="pbem00" revision="refs/heads/lineage-24.0" />
+</manifest>
