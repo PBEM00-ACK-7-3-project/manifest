@@ -5,4 +5,7 @@
   <project path="device/oppo/PBEM00" name="android_device_oppo_PBEM00" remote="pbem00" revision="refs/heads/lineage-24.0" />
   <project path="vendor/oppo/PBEM00" name="proprietary_vendor_oppo_PBEM00" remote="pbem00" revision="refs/heads/lineage-24.0" />
   <project path="device/oppo/PBEM00-kernel" name="sdm670-kernel-prebuilts" remote="pbem00" revision="refs/heads/lineage-24.0" />
+
+  <remove-project name="platform/external/tinyalsa_new" path="external/tinyalsa_new" />
+  <project path="external/tinyalsa_new" name="android_external_tinyalsa_new" remote="pbem00" revision="refs/heads/lineage-24.0" groups="pdk" />
 </manifest>
